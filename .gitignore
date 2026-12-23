@@ -1,0 +1,13 @@
+__pycache__/
+*.egg-info/
+*.pyc
+.pytest_cache/
+logs/
+outputs/
+wandb/
+MUJOCO_LOG.TXT
+
+# Large generated files, wherever they are written (policies/*.onnx is kept: the README uses it)
+*.pt
+*.npz
+*.mp4

@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "badminton-humanoid"
+version = "0.1.0"
+description = "Unitree G1 humanoid playing badminton in MuJoCo: GPU-trained whole-body policy, model-based return planner."
+requires-python = ">=3.11,<3.14"
+dependencies = ["mjlab==1.6.2", "onnxruntime", "imageio-ffmpeg"]
+
+[project.entry-points."mjlab.tasks"]
+badminton_humanoid = "badminton_humanoid.task"
+
+[tool.setuptools.packages.find]
+where = ["src"]
